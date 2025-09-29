@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body { 
+        text-align: center; 
+        margin-top: 100px; 
+        border: 1px solid rgb(20, 20, 20);
+        height: 350px;
+        width: 450px;
+        margin-left: 30%;
+        box-shadow: 0px 0px 10px gray;
+        /* background-image: url(./img/bg.jpeg); */
+        background: linear-gradient(380deg,#454343);
+    }
+    input { 
+        margin: 15px; 
+        padding: 8px; 
+        width: 300px;
+        background-color: rgb(228, 224, 224);
+        border: none;
+        border-radius: 5px;
+    }
+    button { 
+        padding: 10px 20px; 
+        font-size: 18px;
+        margin-top: 15px;
+        border: none;
+        border-radius: 5px;
+    }
+    p{
+        margin-top: 20px;
+        color: white;
+        
+    }
+
+    h2 a{
+        text-decoration: none;
+        color: white;
+    }
+
+    p a{
+        color: blue;
+    }
+
+    @media(max-width:768px){
+    
+    body { 
+        text-align: center; 
+        margin-top: 200px; 
+        border: 1px solid rgb(20, 20, 20);
+        height: 350px;
+        width: 300px;
+        margin-left: 5%;
+        box-shadow: 0px 0px 10px gray;
+        /* background-image: url(./img/bg.jpeg); */
+        background: linear-gradient(380deg,#454343);
+        background-size: cover;
+        backdrop-filter: blur(8px);
+    }
+    input { 
+        margin: 15px; 
+        padding: 8px; 
+        width: 80%;
+        background-color: rgb(228, 224, 224);
+        border: none;
+        border-radius: 5px;
+    }
+    button { 
+        padding: 10px 20px; 
+        font-size: 18px;
+        margin-top: 15px;
+        border: none;
+        border-radius: 5px;
+    }
+    p{
+        margin-top: 20px;
+        color: white;
+        
+    }
+
+    h2 a{
+        text-decoration: none;
+        color: white;
+    }
+
+    p a{
+        color: blue;
+    }
+            
+    }
+
+  </style>
+</head>
+<body>
+    <h2><a href="home.html">Login</a></h2>
+    <input type="text" id="loginusername" placeholder="Username"><br>
+    <input type="password" id="loginpassword" placeholder="Password"><br>
+    <button onclick="login()">Login</button>
+    <p>Don't have an account? <a href="index.html">Register</a></p>
+
+    <script src="./script.js"></script>
+</body>
+</html>

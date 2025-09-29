@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg  txt">
+        <div class="container-fluid">
+            <a class="navbar-brand fs-2 fw-bold fst-italic text-danger ms-3" href="#">Jewellery</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item ms-1">
+                        <a class="nav-link active " aria-current="page" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item ">
+                        <a class="nav-link" href="products.html">Products</a>
+                    </li>
+                    <li class="nav-item ">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                     <li class="nav-item ">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item ">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link position-relative text-dark" href="#" id="cartDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fa-solid fa-cart-shopping fa-lg"></i>
+                            <span id="cart-count"
+                            class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"></span>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end p-2" aria-labelledby="cartDropdown" style="min-width: 300px;">
+                            <li>
+                            <h6 class="dropdown-header">Your Cart</h6>
+                            </li>
+                            <div id="cart-items" class="px-2"></div>
+                            <li>
+                            <hr class="dropdown-divider">
+                            </li>
+                            <li>
+                            <div class="px-2">Total: ₹<span id="total-price"></span></div>
+                            </li>
+                        </ul>
+                        </li>
+                    </ul>
+                </div>
+        </div>
+    </nav>
+
+    
+          <div class="container mt-5">
+  <h2>Add to Card </h2>
+  <div id="dashboard-items" class="row"></div>
+  <div class="mt-5 ">
+    <h4>Total Amount: ₹<span id="dashboard-total">0</span></h4>
+  </div>
+</div>
+<span id="cart-count" class="position-absolute top-0  translate-middle badge rounded-pill bg-danger">0</span>
+<span class="-price1"></span>
+
+    <div class="product">
+        <div class="text1">
+            <p>our products</p>
+        </div>
+        <div class="pro1">
+            <div class="card">
+                <img src="./img/R1_Embracing_Hearts_Solitaire_Ring-removebg-preview.png" class="card-img-top" alt=""> 
+                <h3 class="card-title">Embracing Hearts Solitaire Ring</h3>
+                <p id="price">₹30,000 (20% OFF) <span><i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                        </span></p>
+                <button class="btn btn-dark">Add to Cart</button>
+ 
+            </div>
+            <div class="card">
+                <img src="./img/stern n fern diamond.jpg" class="card-img-top" alt=""> 
+                <h3 class="card-title">stern n fern diamond Ring</h3>
+                <p id="price">₹46,000 (20% OFF) <span><i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                       
+                        </span></p>
+                <button class="btn btn-dark">Add to Cart</button>
+            </div>
+            <div class="card">
+                <img src="./img/caitlin infinity gold ring.webp" class="card-img-top" alt=""> 
+                <h3 class="card-title">caitlin infinity gold ring</h3>
+                <p id="price">₹35,000 (20% OFF) <span><i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star" style="color: #FFD43B ;"></i>
+                        </span></p>
+               <button class="btn btn-dark">Add to Cart</button>
+            </div>
+            <div class="card">
+                <img src="./img/Whimsical_Cluster_Diamond_Stud_Earrings-removebg-preview.png" class="card-img-top" alt=""> 
+                <h3 class="card-title">Whimsical Diamond Stud Earrings</h3>
+                <p id="price">₹67,400 (20% OFF) <span><i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                        </span></p>
+                <button class="btn btn-dark">Add to Cart</button>
+            </div>    
+            <div class="card">
+                <img src="./img/golden_petal_gold_drop_earrings-removebg-preview.png" class="card-img-top" alt=""> 
+                <h3 class="card-title">golden petal drop earrings</h3>
+                <p id="price">₹63,000 (20% OFF) <span><i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                           
+                        </span></p>
+                <button class="btn btn-dark">Add to Cart</button>
+            </div>
+            <div class="card">
+                <img src="./img/The_Mathilda_Stud_Earrings-removebg-preview.png" class="card-img-top" alt=""> 
+                <h3 class="card-title">The Mathilda Stud Earrings</h3>
+                <p id="price">₹31,700 (20% OFF) <span><i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                        </span></p>
+                <button class="btn btn-dark">Add to Cart</button>
+            </div>
+            <div class="card">
+                <img src="./img/Laxmi_Motif_Gold_Necklace-removebg-preview.png" class="card-img-top" alt=""> 
+                <h3 class="card-title">Laxmi Motif Gold Necklace</h3>
+                <p id="price">₹7,17,000 (20% OFF) <span><i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                        </span></p>
+                <button class="btn btn-dark">Add to Cart</button>
+            </div>
+            <div class="card">
+                <img src="./img/tony-groovy-gold-necklace.avif" class="card-img-top" alt=""> 
+                <h3 class="card-title">tony groovy gold necklace</h3>
+                <p id="price">₹2,02,600 (20% OFF) <span><i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                        </span></p>
+               <button class="btn btn-dark">Add to Cart</button>
+            </div>
+            <div class="card">
+                <img src="./img/flawless-and-fashionable-diamond-necklace.avif" class="card-img-top" alt=""> 
+                <h3 class="card-title">Floral Drop Diamond Necklace</h3>
+                <p id="price">₹4,47,000 (20% OFF) <span><i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                        </span></p>
+               <button class="btn btn-dark">Add to Cart</button>
+            </div>
+            <div class="card">
+                <img src="./img/Shinning_Elegance_Gold_Bangle-removebg-preview.png" class="card-img-top" alt=""> 
+                <h3 class="card-title">Shinning Elegance Gold Bangle</h3>
+                <p id="price">₹40,000 (20% OFF) <span><i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                        </span></p>
+               <button class="btn btn-dark">Add to Cart</button>
+            </div>
+            <div class="card">
+                <img src="./img/stone studded gold bangle.avif" class="card-img-top" alt=""> 
+                <h3 class="card-title">stone studded gold bangle</h3>
+                <p id="price">₹70,000 (20% OFF) <span><i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                        </span></p>
+               <button class="btn btn-dark">Add to Cart</button>
+            </div>
+            <div class="card">
+                <img src="./img/Simplistic Diamond Line Bangle.avif" class="card-img-top" alt=""> 
+                <h3 class="card-title">Simplistic Diamond Line Bangle</h3>
+                <p id="price">₹58,000 (20% OFF) <span><i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                        </span></p>
+              <button class="btn btn-dark">Add to Cart</button>
+            </div>
+            <div class="card">
+                <img src="./img/multi-band-bracelet-with-diamond.avif" class="card-img-top" alt=""> 
+                <h3 class="card-title">multi-band diamond bracelet</h3>
+                <p id="price">₹85,000 (20% OFF) <span><i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                        </span></p>
+               <button class="btn btn-dark">Add to Cart</button>
+            </div>
+            <div class="card">
+                <img src="./img/fancy leaves diamond cuff bracelet.webp" class="card-img-top" alt=""> 
+                <h3 class="card-title">fancy diamond cuff bracelet</h3>
+                <p id="price">₹61,000 (20% OFF) <span><i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                        </span></p>
+                <button class="btn btn-dark">Add to Cart</button>
+            </div>
+            <div class="card">
+                <img src="./img/mahin diamond oval bracelet.webp" class="card-img-top" alt=""> 
+                <h3 class="card-title">mahin diamond oval bracelet</h3>
+                <p id="price">₹30,000 (20% OFF) <span><i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                            <i class="fa-solid fa-star " style="color: #FFD43B ;"></i>
+                        </span></p>
+              <button class="btn btn-dark">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container5">
+        <footer>
+            <div class="con1">
+                <h3>information</h3>
+                <p>FAQ's</p>
+                <p>contact us</p>
+                <p>about</p>
+                <p>privacy policy</p>
+                <p>terms of use</p>
+            </div>
+            <div class="con2">
+                <h3>POPULAR CATEGORIES</h3>
+                <p>Necklace</p>
+                <p>earrings</p>
+                <p>bangles</p>
+                <p>rings</p>
+                <p>bracelet</p>
+            </div>
+            <div class="guide">
+                <h3>Jewellery guides</h3>
+                <p>diamond guide</p>
+                <p>metal guide</p>
+                <p>size guide</p>
+                <p>gold rate guide</p>
+                <p>jewellery care</p>
+            </div>
+            <div class="con3">
+                <p id="hi">Sign up for new arrivals, offers, and more!</p>
+                <input type="text" placeholder="Email address"><i class="fa-solid fa-paper-plane"
+                    style="color: #111212;"></i>
+                <p><i class="fa-solid fa-phone"></i> 9876543210</p>
+                <p><i class="fa-solid fa-envelope"></i> jewelles@gmail.com</p>
+                <div id="icon">
+                    <p><i class="fa-brands fa-facebook"></i></p>
+                    <p><i class="fa-brands fa-instagram"></i></p>
+                    <p><i class="fa-brands fa-x-twitter"></i></p>
+                    <p><i class="fa-brands fa-youtube"></i></p>
+                </div>
+            </div>
+        
+        </footer>
+            <div class="con4">
+                <p>&copy;Copyrights - All Rights Reserved - The Jewellery</p>
+            </div>
+    </div>
+
+    <script src="./script.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous">
+    </script>
+</body>
+
+</html>

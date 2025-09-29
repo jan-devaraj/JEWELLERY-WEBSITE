@@ -1,0 +1,1214 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.txt{
+    /* background: linear-gradient(380deg,#454343 40%,#d3e6d2 40%);  */
+    border-bottom: 1px solid rgb(234, 228, 228);
+}
+
+.txt ul {
+   margin-left: 35%;
+}
+
+.txt ul li{
+   margin-left: 14%;
+   font-size: 18px;
+   font-weight: 500;
+}
+
+.catimg{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-left: 35px;
+    margin-top: 30px;
+    gap: 50px;
+}
+
+.cont p{
+    text-align: center;
+    margin-top: 50px;
+    font-size: 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.neck img{
+    height: 200px;
+    width: 200px;
+    border-radius: 100px;
+}
+
+.neck p{
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+.earrings img{
+    height: 200px;
+    width: 200px;
+    border-radius: 100px;
+}
+
+.earrings p{
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+.bangles img{
+    height: 200px;
+    width: 200px;
+    border-radius: 100px;
+}
+
+.bangles p{
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+.rings img{
+    height: 200px;
+    width: 200px;
+    border-radius: 100px;
+}
+
+.rings p{
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+.bracelet img{
+    height: 200px;
+    width: 200px;
+    border-radius: 100px;
+}
+
+.bracelet p{
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.cont1 p{
+    text-align: center;
+    margin-top: 50px;
+    font-size: 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.cont2{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.con{
+    border: 1px solid gray;
+    height: 430px;
+    width: 350px;
+    margin-left: 30px;
+    margin-top: 30px;
+    box-shadow: 0px 0px 10px rgb(206, 198, 198);
+    border: none;
+    border-radius: 30px;
+}
+
+.con:hover{
+    box-shadow: 0px 0px 10px 5px rgb(214, 214, 214);
+}
+
+.con img{
+    height: 250px;
+    width: 300px;
+    margin-top: 15px;
+    margin-left: 25px;
+    border-radius: 5px;
+}
+
+.con h3{
+    margin-top: 10px;
+    margin-left: 35px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.con p{
+    margin-top: 20px;
+    margin-left: 25px;
+    font-size: 16px;
+    font-weight: 500;
+    text-align: left;
+}
+
+.con span{
+    margin-left: 50px;
+}
+
+.con button{
+    margin-left: 28%;
+    height: 40px;
+    width: 150px;
+    font-size: 18px;
+    font-weight: 500;
+    background-color: black;
+    color: white;
+    text-transform: uppercase;
+    border: none;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.cont6{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+}
+
+.icon1 img{
+    height: 100px;
+    width: 100px;
+    margin-top: 70px;
+    margin-left: 60px;
+}
+
+.icon1 p{
+    margin-left: 50px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.cont3{
+    background-color: rgb(244, 241, 236);
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.text p{
+    width: 500px;
+    margin-top: 30px;
+    margin-left: 30px;
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.vid video{
+    height: 350px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 10%;
+}
+
+.cont4 img{
+    height: 100px;
+    width: 200px;
+}
+
+.container4 p{
+    text-align: center;
+    margin-top: 50px;
+    font-size: 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+footer{
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 30px;
+    margin-top: 20px;
+    padding-top: 30px;
+    padding-bottom: 20px;
+}
+
+.con1 h3{
+    text-transform: uppercase;
+    margin-left: 20px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.con1 p{
+    margin-top: 20px;
+    margin-left: 20px;
+    text-transform: capitalize;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.con2 h3{
+    text-transform: uppercase;
+    margin-left: 15px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.con2 p{
+    margin-top: 20px;
+    margin-left: 15px;
+    text-transform: capitalize;
+    font-size: 16px;
+    font-weight: 500;
+}
+.guide h3{
+    text-transform: uppercase;
+    margin-left: 15px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.guide p{
+    margin-top: 20px;
+    margin-left: 15px;
+    text-transform: capitalize;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.con3 #hi{
+    margin-left: 15px;
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 1px;
+}
+
+.con3 input{
+    margin-left: 15px;
+    height: 40px;
+    width: 300px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgb(234, 232, 232);
+}
+
+.con3 i{
+    margin-left: -30px;
+}
+
+.con3 p{
+    margin-top: 20px;
+    margin-left: 50px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.con3 #icon{
+    display: flex;
+}
+
+.con4 p{
+  color: white;
+  padding-bottom: 20px;
+  margin-left: 30%;
+  font-size: 18px;
+  font-weight: 500;
+}
+.container5{
+    background-color: black;
+}
+
+.text1 p{
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    font-size: 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.us{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.us1 img{
+    height: 300px;
+    width: 550px;
+    margin-left: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+.us2 h3{
+    margin-left: 30px;
+    margin-top: 50px;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.us2 p{
+    width: 550px;
+    margin-top: 10px;
+    margin-left: 33px;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.us3{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.us4 img{
+    height: 300px;
+    width: 550px;
+    margin-left: 8%;
+    margin-top: 50px;
+    border-radius: 10px;
+}
+
+.us5 h3{
+    margin-left: 10px;
+    margin-top: 17%;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.us5 p{
+    width: 550px;
+    margin-top: 10px;
+    margin-left: 10px;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.us6{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.us7 img{
+    height: 300px;
+    width: 550px;
+    margin-left: 10px;
+    margin-top: 50px;
+    border-radius: 10px;
+}
+
+.us8 h3{
+    margin-left: 35px;
+    margin-top: 17%;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.us8 p{
+    width: 550px;
+    margin-top: 10px;
+    margin-left: 35px;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.text2 h1{
+    text-align: center;
+    margin-top: 50px;
+    font-size: 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.text2 p{
+    font-size: 18px;
+    font-weight: 400;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.text3 h1{
+    margin-top: 30px;
+    margin-left: 60px;
+    font-size: 25px;
+    font-weight: 700;
+    text-transform: capitalize;
+    padding-top: 20px;
+}
+
+.mes img{
+    height: 500px;
+    width: 100%;
+}
+
+.mes h1{
+    position: absolute;
+    margin-left: 60%;
+    margin-top: 15%;
+    font-size: 60px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: white;
+}
+
+.message1{
+    height: 530px;
+    width: 950px;
+    margin-top: 35px;
+    margin-left: 30px;
+    margin-bottom: 50px;
+    border-radius: 10px; 
+    border: none;
+    display: flex;
+}
+
+form input{
+    height: 40px;
+    width: 80%;
+    margin-top: 20px;
+    margin-left: 40px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgba(252, 249, 249, 0.904);
+    border: none;
+}
+
+form textarea{
+    width: 80%;
+    margin-top: 20px;
+    margin-left: 40px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgba(252, 249, 249, 0.904);
+    border: none;
+}
+
+form button{
+    margin-top: 20px;
+    margin-left: 40px;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 10px;
+    border: none;
+    height: 50px;
+    width: 150px;
+    background-color: black;
+    color: white;
+}
+
+.text4 h1{
+    margin-top: 35%;
+    margin-left: 40%;
+    font-size: 25px;
+    font-weight: 700;
+    text-transform: capitalize;
+    width: 300px;
+}
+
+.text4 p{
+    margin-left: 40%;
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: 400;
+    width: 330px;
+}
+
+.pro1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.card{
+    border: 1px solid rgb(178, 174, 174);
+    height: 380px;
+    width: 300px;
+    margin-top: 35px;
+    margin-left: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px 5px rgb(243, 239, 239);
+    border: none;
+}
+
+.card:hover{
+    box-shadow: 0px 0px 10px 5px rgb(214, 214, 214);
+}
+
+.card img{
+    height: 200px;
+    width: 200px;
+    margin-top: 10px;
+    margin-left: 45px;
+}
+
+.card img:hover{
+    transform: scale(1.10);
+}
+
+.card h3{
+    text-align: center;
+    text-transform: capitalize;
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.card p{
+    margin-top: 20px;
+    margin-left: 20px;
+    font-size: 16px;
+    font-weight: 500;
+    text-align: left;
+}
+
+.card span{
+    margin-left: 20px;
+}
+
+.card button{
+    margin-left: 25%;
+    height: 40px;
+    width: 150px;
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+    text-transform: uppercase;
+    border: none;
+    margin-top: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+#dashboard-items .card {
+  transition: transform 0.2s ease;
+  
+}
+
+#dashboard-items .card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  object-fit: cover;
+}
+
+.cart-item img {
+  width: 50px;
+  height: 50px;
+}
+
+.btn-sm {
+  padding: 0.25rem 0.5rem;
+}
+
+
+@media(max-width:768px){
+
+.txt{
+    /* background: linear-gradient(380deg,#454343 40%,#d3e6d2 40%);  */
+    border-bottom: 1px solid rgb(234, 228, 228);
+}
+
+.txt ul {
+   margin-left: 10%;
+}
+
+.txt ul li{
+   margin-left: 1%;
+   font-size: 18px;
+   font-weight: 500;
+}
+
+.back img{
+    height: 230px;
+    width: 100%;
+}
+
+.catimg{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-left: 8px;
+    margin-top: 30px;
+    gap: 50px;
+}
+
+.cont p{
+    text-align: center;
+    margin-top: 50px;
+    font-size: 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.neck img{
+    height: 200px;
+    width: 200px;
+}
+
+.neck p{
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+.earrings img{
+    height: 200px;
+    width: 200px;
+}
+
+.earrings p{
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+.bangles img{
+    height: 200px;
+    width: 200px;
+}
+
+.bangles p{
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+.rings img{
+    height: 200px;
+    width: 200px;
+    border-radius: 100px;
+}
+
+.rings p{
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+.bracelet img{
+    height: 200px;
+    width: 200px;
+    border-radius: 100px;
+}
+
+.bracelet p{
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.cont1 p{
+    text-align: center;
+    margin-top: 50px;
+    font-size: 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.cont2{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.con{
+    border: 1px solid gray;
+    height: 430px;
+    width: 350px;
+    margin-left: 8px;
+    margin-top: 30px;
+    box-shadow: 0px 0px 10px rgb(206, 198, 198);
+    border: none;
+    border-radius: 30px;
+}
+
+.con:hover{
+    box-shadow: 0px 0px 10px 5px rgb(214, 214, 214);
+}
+
+.con img{
+    height: 250px;
+    width: 300px;
+    margin-top: 15px;
+    margin-left: 25px;
+    border-radius: 5px;
+}
+
+.con h3{
+    margin-top: 10px;
+    margin-left: 35px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.con p{
+    margin-top: 20px;
+    margin-left: 25px;
+    font-size: 16px;
+    font-weight: 500;
+    text-align: left;
+}
+
+.con span{
+    margin-left: 50px;
+}
+
+.con button{
+    margin-left: 28%;
+    height: 40px;
+    width: 150px;
+    font-size: 18px;
+    font-weight: 500;
+    background-color: black;
+    color: white;
+    text-transform: uppercase;
+    border: none;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.cont6{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.icon1 img{
+    height: 100px;
+    width: 100px;
+    margin-top: 70px;
+    margin-left: 40px;
+}
+
+.icon1 p{
+    margin-left: 30px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.cont3{
+    background-color: rgb(244, 241, 236);
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.text p{
+    width: 300px;
+    margin-top: 30px;
+    margin-left: 30px;
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.vid video{
+    height: 300px;
+    width: 300px;
+    margin-top: 3%;
+    margin-bottom: 20px;
+    margin-left: 5%;
+}
+
+.cont4 img{
+    height: 100px;
+    width: 200px;
+}
+
+.container4 p{
+    text-align: center;
+    margin-top: 50px;
+    font-size: 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+footer{
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 10px;
+    margin-top: 20px;
+    padding-top: 30px;
+    padding-bottom: 20px;
+}
+
+.con1 h3{
+    text-transform: uppercase;
+    margin-left: 20px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.con1 p{
+    margin-top: 20px;
+    margin-left: 20px;
+    text-transform: capitalize;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.con2 h3{
+    text-transform: uppercase;
+    margin-left: 15px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.con2 p{
+    margin-top: 20px;
+    margin-left: 15px;
+    text-transform: capitalize;
+    font-size: 16px;
+    font-weight: 500;
+}
+.guide h3{
+    text-transform: uppercase;
+    margin-left: -53%;
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.guide p{
+    margin-top: 20px;
+    margin-left: -53%;
+    text-transform: capitalize;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.con3 #hi{
+    margin-left: -50px;
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 1px;
+}
+
+.con3 input{
+    margin-left: -50px;
+    height: 40px;
+    width: 300px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgb(234, 232, 232);
+}
+
+.con3 i{
+    margin-left: -30px;
+}
+
+.con3 p{
+    margin-top: 20px;
+    margin-left: -10px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.con3 #icon{
+    display: flex;
+    gap: 40px;
+    margin-left: 10px;
+}
+
+.con4 p{
+  color: white;
+  padding-bottom: 20px;
+  margin-left: 10%;
+  font-size: 18px;
+  font-weight: 500;
+}
+.container5{
+    background-color: black;
+}
+
+.text1 p{
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    font-size: 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.us{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.us1 img{
+    height: 300px;
+    width: 320px;
+    margin-left: 1px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+.us2 h3{
+    margin-left: 3%;
+    margin-top: 30px;
+    font-size: 30px;
+    font-weight: 500;
+    width: 300px;
+}
+
+.us2 p{
+    margin-top: 10px;
+    margin-left: 3%;
+    font-size: 18px;
+    font-weight: 400;
+    width: 300px;
+}
+
+.us3{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.us4 img{
+    height: 300px;
+    width: 300px;
+    margin-left: 1%;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.us5 h3{
+    margin-left: 1%;
+    margin-top: 10%;
+    font-size: 30px;
+    font-weight: 500;
+    width: 300px;
+}
+
+.us5 p{
+    width: 300px;
+    margin-top: 10px;
+    margin-left: 1%;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.us6{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.us7 img{
+    height: 300px;
+    width: 300px;
+    margin-left: 1px;
+    margin-top: 50px;
+    border-radius: 10px;
+}
+
+.us8 h3{
+    margin-left: 3%;
+    margin-top: 5%;
+    font-size: 30px;
+    font-weight: 500;
+    width: 300px;
+}
+
+.us8 p{
+    width: 300px;
+    margin-top: 10px;
+    margin-left: 3%;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.text2 h1{
+    text-align: center;
+    margin-top: 30px;
+    font-size: 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.text2 p{
+    font-size: 18px;
+    font-weight: 400;
+    text-align: center;
+    margin-top: 15px;
+    width: 400px;
+    margin-left: 3%;
+}
+
+.text3 h1{
+    margin-top: 1px;
+    margin-left: 80px;
+    font-size: 25px;
+    font-weight: 700;
+    text-transform: capitalize;
+    padding-top: 20px;
+}
+
+.mes img{
+    height: 400px;
+    width: 100%;
+}
+
+.mes h1{
+    position: absolute;
+    margin-left: 30%;
+    margin-top: 35%;
+    font-size: 60px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: white;
+}
+
+.message1{
+    height: 530px;
+    width: 700px;
+    margin-top: 10px;
+    margin-left: 5px;
+    margin-bottom: 50px;
+    border-radius: 10px; 
+    border: none;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+form input{
+    height: 40px;
+    width: 50%;
+    margin-top: 20px;
+    margin-left: 40px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgba(252, 249, 249, 0.904);
+    border: none;
+}
+
+form textarea{
+    height: 90px;
+    width: 50%;
+    margin-top: 20px;
+    margin-left: 40px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgba(252, 249, 249, 0.904);
+    border: none;
+    margin-bottom: 38px;
+}
+
+form button{
+    margin-top: 15%;
+    margin-left: -50%;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 10px;
+    border: none;
+    height: 50px;
+    width: 150px;
+    background-color: black;
+    color: white;
+}
+
+.text4 h1{
+    margin-top: 5%;
+    margin-left: 10%;
+    font-size: 25px;
+    font-weight: 700;
+    text-transform: capitalize;
+    width: 300px;
+}
+
+.text4 p{
+    margin-left: 10%;
+    margin-top: 0px;
+    font-size: 16px;
+    font-weight: 400;
+    width: 300px;
+    margin-bottom: 20px;
+}
+
+.pages{
+    overflow: hidden;
+}
+
+.pro1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.proimg{
+    border: 1px solid rgb(178, 174, 174);
+    height: 380px;
+    width: 300px;
+    margin-top: 35px;
+    margin-left: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px 5px rgb(243, 239, 239);
+    border: none;
+}
+
+.proimg:hover{
+    box-shadow: 0px 0px 10px 5px rgb(214, 214, 214);
+}
+
+.proimg img{
+    height: 200px;
+    width: 200px;
+    margin-top: 10px;
+    margin-left: 45px;
+}
+
+.proimg h3{
+    text-align: center;
+    text-transform: capitalize;
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.proimg p{
+    margin-top: 20px;
+    margin-left: 20px;
+    font-size: 16px;
+    font-weight: 500;
+    text-align: left;
+}
+
+.proimg span{
+    margin-left: 20px;
+}
+
+.proimg button{
+    margin-left: 25%;
+    height: 40px;
+    width: 150px;
+    font-size: 18px;
+    font-weight: 500;
+    background-color: black;
+    color: white;
+    text-transform: uppercase;
+    border: none;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+}
